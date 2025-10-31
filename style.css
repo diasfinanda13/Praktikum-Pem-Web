@@ -1,0 +1,25 @@
+.asset-card::after {
+  content: "Buka Arsip Proyek";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  border-radius: 0.5rem;
+}
+
+.asset-card:hover::after {
+  opacity: 1;
+}
+
+#priority-alpha {
+  border-color: #00ffff;
+}
+
+#mission-control .asset-card:hover {
+  border-color: #ff00ff;
+}
